@@ -49,7 +49,7 @@ Com a aplicação rodando localmente, você pode testar todos os endpoints diret
 
 1. Clonar o repositório:
    ```Bash
-   git clone [https://github.com/ryaneduardoo/rpg-builds.git](https://github.com/ryaneduardoo/rpg-builds.git)
+   git clone https://github.com/ryaneduardoo/rpg-builds.git
 
 2. Acessar a pasta do projeto:
    ```Bash
